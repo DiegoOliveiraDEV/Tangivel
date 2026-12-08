@@ -87,10 +87,10 @@ A implementação utiliza o Arduino Uno como unidade central de controle, sendo 
   <tr>
 <td width="50%"><img src="Imagens/indutivo.png" ><br><sub>Indutivo</sub></td>
     
-<td width="50%"><img src="Imagens/obejto de luz.png" ><br><sub>Objeto de luz</sub></td>
+<td width="50%"><img src="Imagens/obejto de luz.png" ><br><sub>Luz</sub></td>
 </tr>
-<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto4</sub></td>
-<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto4</sub></td>
+<td width="50%"><img src="Imagens/ObjInstrumental.png" ><br><Instrumental</sub></td>
+<td width="50%"><img src="Imagens/ObjTransito.png" ><br><sub>Transito</sub></td>
 </tr>
 
 </table>
