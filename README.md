@@ -24,7 +24,7 @@
 
 <p align="center">
   <sub>Projeto apresentado como requisito à obtenção de nota na disciplina de Laboratório Imersivo - Design de Experiências Audiovisuais Interativas, ministrada pelo Prof. Dr. Gilson Oliveira Barreto ao curso de Design de Produto da Faculdade de Artes Visuais, Universidade Federal de Goiás, no semestre 2026.2
-Discentes: Amannda, Ana, Carlos, Diego, Ellen, Giovanna, Herikson, Rafael, Wilkerson
+Discentes: Amannda Leonel Dutra, Ana Clara de Paula Quintão, Carlos Eduardo Xavier Soares, Diego Oliveira de Sousa, Ellen Fidelis da Silva, Giovanna Braz dos Santos Costa, Herikson Pereira da Cunha, Rafael David Noleto, Wilkerson Rodrigo Alves de Almeida
   </sub>
 </p>
 
