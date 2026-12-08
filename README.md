@@ -72,9 +72,7 @@ Lista de todos os componentes usados
 ## Montagem
 
 <p>
-  <b>Este projeto foi desenvolvido integralmente utilizando a plataforma Arduino Uno, com a integração de seus respectivos componentes eletrônicos, módulos e drivers. O sistema foi programado para controlar e executar uma sequência de acionamentos, permitindo a comunicação entre os componentes e o gerenciamento das diferentes etapas de funcionamento.
-
-A implementação utiliza o Arduino Uno como unidade central de controle, sendo responsável pelo processamento dos comandos e pela coordenação dos dispositivos conectadosa.
+  <b>Nesta seção estão reunidas as imagens da montagem física do projeto e o esquema completo da infraestrutura utilizada nos Arduinos. As fotos demonstram a organização prática dos componentes e conexões em bancada, enquanto o diagrama apresenta a arquitetura lógica do sistema, detalhando a pinagem e a comunicação entre os módulos para facilitar o entendimento e a replicação do circuito.
 </p>
 
 <table>
