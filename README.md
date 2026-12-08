@@ -79,14 +79,17 @@ A implementação utiliza o Arduino Uno como unidade central de controle, sendo 
 
 <table>
 <tr>
-<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto01</sub></td>
+<td width="50%"><img src="Imagens/Totem.png" ><br><sub>Totem</sub></td>
   
-<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto2</sub></td>
+<td width="50%"><img src="Imagens/Vozes.png" ><br><sub>Vozes</sub></td>
 </tr>
 
   <tr>
-<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto3</sub></td>
+<td width="50%"><img src="Imagens/indutivo.png" ><br><sub>Indutivo</sub></td>
     
+<td width="50%"><img src="Imagens/obejto de luz.png" ><br><sub>Objeto de luz</sub></td>
+</tr>
+<td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto4</sub></td>
 <td width="50%"><img src="Imagens/Totem.png" ><br><sub>foto4</sub></td>
 </tr>
 
