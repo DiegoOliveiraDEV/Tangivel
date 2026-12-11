@@ -102,9 +102,9 @@ Lista de todos os componentes usados
 
 ## Bibliotecas Utilizadas 
 
-| Biblioteca | Componente | Para que serve | Link |
-|---|---|---|---|
-| `Arduino.h` | Arduino Uno | Funções básicas da plataforma | [Acessar](https://github.com/arduino/ArduinoCore-avr) |
-| `SoftwareSerial.h` | DFPlayer Mini | Cria uma porta serial em outros pinos | [Acessar](https://github.com/arduino/ArduinoCore-avr/blob/63092126a406402022f943ac048fa195ed7e944b/libraries/SoftwareSerial/src/SoftwareSerial.h) |
-| `DFRobotDFPlayerMini.h` | DFPlayer Mini | Controla o módulo MP3 | [Acessar](https://github.com/DFRobot/DFRobotDFPlayerMini) |
-| `ChainableLED.h` | Driver P9813 | Controla as cores dos LEDs | [Acessar](https://github.com/pjpmarques/ChainableLED) |
+| Biblioteca | Componente | Para que serve |
+|---|---|---|
+| `Arduino.h` | Arduino Uno | Funções básicas da plataforma |
+| `SoftwareSerial.h` | DFPlayer Mini | Cria uma porta serial em outros pinos |
+| `DFRobotDFPlayerMini.h` | DFPlayer Mini | Controla o módulo MP3 |
+| `ChainableLED.h` | Driver P9813 | Controla as cores dos LEDs |
