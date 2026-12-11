@@ -65,7 +65,8 @@ Lista de todos os componentes usados
 | 05 | Switch Blue | Botão mecânico | Entrada acionada pelo usurario |
 | 02 | Hc-sr04 | Sensor Ultrassônico De Distância | Medição da distancia por ondas sonoras |
 
-<sub>A brush made from another app's file keeps its look as closely as ProCraft's engine allows; a plugin engine draws it the way that app does. Plugins are off until you turn them on in Prefs › Plugins.</sub>
+<sub>Notas: você pode substituir os componentes por outros modelos equivalentes, mantendo a mesma funcionalidade. Apenas a chamada da biblioteca e trechos específicos do código precisarão ser adaptados.
+</sub>
 
 <h4 align="center" >
   ...
