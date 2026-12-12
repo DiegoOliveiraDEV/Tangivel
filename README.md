@@ -20,6 +20,7 @@
   <a href="Objeto de Totem/totem.ino"><img src="Imagens/Icons/Objeto de Totem.png" height="30"></a>
   <a href="Objeto de Luz/ObjLuzes.ino"><img src="Imagens/Icons/Objeto de Luz.png" height="30"></a>
   <a href="Objeto Trânsito/TransitoNovo.ino"><img src="Imagens/Icons/Objeto de Transito.png" height="30"></a>
+   <a href="Objeto Indutivo/ObjIndutivo.ino"><img src="Imagens/Icons/Objeto-Indutivo.png" height="30"></a>
 </p>
 
 <p align="center">
