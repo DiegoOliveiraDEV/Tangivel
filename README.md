@@ -64,6 +64,7 @@ Lista de todos os componentes usados
 | 03 | RF-5050-2m-USB-5V | Fita LED RGB (2 m, 5 V) | Produz a resposta luminosa |
 | 05 | Switch Blue | Botão mecânico | Entrada acionada pelo usurario |
 | 02 | Hc-sr04 | Sensor Ultrassônico De Distância | Medição da distancia por ondas sonoras |
+| 03 | sd card - Sandisk Ultra 16Gb | Cartão de memória | Armazenar áudios mp3 |
 
 <sub>Notas: você pode substituir os componentes por outros modelos equivalentes, mantendo a mesma funcionalidade. Apenas a chamada da biblioteca e trechos específicos do código precisarão ser adaptados.
 </sub>
@@ -90,7 +91,7 @@ Lista de todos os componentes usados
     
 <td width="50%"><img src="Imagens/obejto de luz.png" ><br><sub>Luz</sub></td>
 </tr>
-<td width="50%"><img src="Imagens/ObjInstrumental.png" ><br><Instrumental</sub></td>
+<td width="50%"><img src="Imagens/ObjInstrumental.png" ><br><sub><Instrumental</sub></td>
 <td width="50%"><img src="Imagens/ObjTransito.png" ><br><sub>Transito</sub></td>
 </tr>
 
